@@ -1,0 +1,8 @@
+# PERFECTPASS 1.0.0 dependencies (lower bounds only; pip picks the newest compatible versions)
+
+# --- Runtime ---
+rich>=13.7.0          # terminal interface
+zxcvbn>=4.4.28        # pattern-aware password strength estimation (pure Python)
+
+# --- Development / testing ---
+pytest>=8.0.0
